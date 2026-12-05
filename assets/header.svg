@@ -1,0 +1,98 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050911"/>
+      <stop offset="55%" stop-color="#0a1322"/>
+      <stop offset="100%" stop-color="#06221b"/>
+    </linearGradient>
+    <radialGradient id="aura1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(340 220)">
+      <stop offset="0%" stop-color="#00F59B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00F59B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 200) rotate(25) scale(260 150)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="neonText" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#D1FAE5"/>
+      <stop offset="100%" stop-color="#00F59B"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F59B" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00F59B" stop-opacity="0.5"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#10B981" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 658px 42px; }
+    .float { animation: float 5s ease-in-out infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+  </style>
+
+  <!-- Main card -->
+  <rect x="1" y="1" width="898" height="218" rx="22" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="218" rx="22" fill="url(#grid)"/>
+  <rect x="1" y="1" width="898" height="218" rx="22" fill="url(#aura1)"/>
+  <rect x="1" y="1" width="898" height="218" rx="22" fill="url(#aura2)"/>
+
+  <!-- Terminal window dots -->
+  <circle cx="34" cy="34" r="5" fill="#F43F5E" fill-opacity="0.85"/>
+  <circle cx="52" cy="34" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+  <circle cx="70" cy="34" r="5" fill="#00F59B" fill-opacity="0.9"/>
+  <text x="90" y="38" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">~/murillodejesus/profile.ts</text>
+
+  <!-- Live status pill -->
+  <rect x="614" y="25" width="258" height="30" rx="15" fill="#062C22" stroke="#00F59B" stroke-opacity="0.4" stroke-width="1"/>
+  <circle class="pulse" cx="634" cy="40" r="4.5" fill="#00F59B"/>
+  <text x="648" y="44" fill="#A7F3D0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4">BUILDING WITH AI &amp; FULL-STACK</text>
+
+  <!-- Main Heading -->
+  <text x="36" y="106" fill="url(#neonText)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="900" letter-spacing="-1">Murillo de Jesus</text>
+
+  <!-- Subtitle -->
+  <text x="38" y="138" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600">
+    Software Developer  •  Full-Stack Web &amp; PWA  •  AI Automations
+  </text>
+
+  <!-- Mini tags -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">
+    <rect x="36" y="160" width="108" height="28" rx="9" fill="#00F59B" fill-opacity="0.12" stroke="#00F59B" stroke-opacity="0.35"/>
+    <text x="90" y="178" fill="#00F59B">TypeScript</text>
+
+    <rect x="154" y="160" width="88" height="28" rx="9" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.35"/>
+    <text x="198" y="178" fill="#6EE7B7">Next.js</text>
+
+    <rect x="252" y="160" width="84" height="28" rx="9" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="294" y="178" fill="#7DD3FC">Python</text>
+
+    <rect x="346" y="160" width="100" height="28" rx="9" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.35"/>
+    <text x="396" y="178" fill="#6EE7B7">Supabase</text>
+
+    <rect x="456" y="160" width="104" height="28" rx="9" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.35"/>
+    <text x="508" y="178" fill="#DDD6FE">Gemini AI</text>
+  </g>
+
+  <!-- Right decorative code emblem -->
+  <g transform="translate(722, 84)">
+    <g class="float">
+      <rect x="0" y="0" width="150" height="104" rx="18" fill="#0B1322" fill-opacity="0.88" stroke="#00F59B" stroke-opacity="0.35" stroke-width="1.2"/>
+      <text x="18" y="32" fill="#00F59B" font-family="ui-monospace, monospace" font-size="13" font-weight="700">&lt;Dev /&gt;</text>
+      <rect x="18" y="45" width="92" height="6" rx="3" fill="#00F59B" fill-opacity="0.6"/>
+      <rect x="18" y="60" width="112" height="6" rx="3" fill="#38BDF8" fill-opacity="0.45"/>
+      <rect x="18" y="75" width="74" height="6" rx="3" fill="#A78BFA" fill-opacity="0.5"/>
+      <text x="18" y="95" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Learn by Practice</text>
+    </g>
+  </g>
+</svg>
