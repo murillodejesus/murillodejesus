@@ -91,7 +91,7 @@ const murillo = {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=murillodejesus&bg_color=0A1322&color=94A3B8&line=00F59B&point=FFFFFF&area=true&area_color=10B981&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20Recentes" alt="Gráfico de Contribuições" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=murillodejesus&theme=github_dark" alt="Resumo e Gráfico de Contribuições" width="700" />
 </p>
 
 ---
