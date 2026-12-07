@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Murillo de Jesus — Software Developer" width="100%" />
+  <img src="./assets/header.svg" alt="Murillo de Jesus — Software Developer and Software Analyst" width="100%" />
 </p>
 
 <p align="center">
