@@ -1,5 +1,10 @@
+<details>
+<summary>🇧🇷 <strong>Ler este perfil em Português (PT-BR)</strong> — clique para expandir</summary>
+
+<br />
+
 <p align="center">
-  <img src="./assets/header.svg" alt="Murillo de Jesus — Software Developer and Software Analyst" width="100%" />
+  <img src="./assets/header-pt.svg" alt="Murillo de Jesus — Desenvolvedor de Software Full-Stack e Integração de APIs de IA" width="100%" />
 </p>
 
 <p align="center">
@@ -24,34 +29,29 @@ const murillo = {
   location: "São Bento do Sul, SC — Brasil (Gaúcho 🧉)",
   focus: [
     "Aplicações Web & PWAs Mobile-First (Next.js, React, TypeScript)",
-    "Automação & Produtos com Inteligência Artificial (Gemini AI, Python, Apps Script)",
+    "Integração de APIs de IA em sites e apps (Gemini API, extração estruturada de dados, automação)",
     "Arquitetura segura com PostgreSQL, Supabase Auth & Row Level Security (RLS)",
   ],
+  aiUsage:
+    "Uso IA via integração de APIs em sites e apps (ex.: Gemini API, extração estruturada de dados) — não para gerar código.",
   mindset: "Learn by Practice! — aprender construindo soluções reais para o dia a dia.",
 };
 ```
 
-> Sou apaixonado por transformar problemas reais do dia a dia em **produtos rápidos, bonitos e úteis**. Gosto de unir desenvolvimento full-stack, boa experiência mobile e automação com IA para eliminar tarefas manuais.
+> Sou apaixonado por transformar problemas reais do dia a dia em **produtos rápidos, bonitos e úteis**. Uno desenvolvimento full-stack autoral, boa experiência mobile e **integração de APIs de IA diretamente em sites e apps** (como a **Gemini API** para extração estruturada de dados e automações) — sempre utilizando IA como funcionalidade integrada aos produtos, **e não para gerar código**.
 
 ---
 
 ### 🛠️ Tech Stack & Ferramentas
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,nextjs,react,tailwind,nodejs,supabase,postgres,vercel,git,github,vscode&theme=dark&perline=8" alt="Tech Stack" />
-</p>
+| Categoria | Tecnologias |
+| :--- | :--- |
+| **🎨 Frontend & UI** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Next.js 15](https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
+| **⚙️ Backend & Database** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase + RLS](https://img.shields.io/badge/Supabase%20%2B%20RLS-111827?style=flat-square&logo=supabase&logoColor=3ECF8E) |
+| **🤖 AI APIs & Automation** | ![Gemini API](https://img.shields.io/badge/Gemini%20API-1E293B?style=flat-square&logo=googlegemini&logoColor=00F59B) ![Structured Data Extraction](https://img.shields.io/badge/Structured%20Data%20Extraction-064E3B?style=flat-square&logo=json&logoColor=00F59B) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-0F172A?style=flat-square&logo=googleappsscript&logoColor=4285F4) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1E293B?style=flat-square&logoColor=00F59B) |
+| **☁️ Cloud & Dev Tools** | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase%20%2B%20RLS-111827?style=flat-square&logo=supabase&logoColor=3ECF8E" />
-  <img src="https://img.shields.io/badge/Gemini%20AI-1E293B?style=flat-square&logo=google&logoColor=00F59B" />
-  <img src="https://img.shields.io/badge/Google%20Apps%20Script-0F172A?style=flat-square&logo=google&logoColor=4285F4" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-</p>
+> <sub>💡 **Sobre o uso de IA:** integro APIs de IA (como a Gemini API) diretamente em sites e apps para extração estruturada de dados, processamento multimodal e automações de produto — não para gerar código.</sub>
 
 ---
 
@@ -62,10 +62,10 @@ const murillo = {
     <td width="50%" valign="top">
       <h3>💚 MyPocket — Smart Finance PWA</h3>
       <p>
-        Aplicativo pessoal <strong>mobile-first (PWA)</strong> para controle financeiro inteligente com tema escuro neon, leitura automática de <strong>notas fiscais, áudios, OFX e CSV</strong> via <strong>Gemini AI</strong>, automação 24h no Google Drive, painel de cartões, divisão de gastos, controle de terceiros e assistente IA integrado.
+        Aplicativo pessoal <strong>mobile-first (PWA)</strong> escrito com código autoral para controle financeiro inteligente em tema escuro neon. Integra a <strong>Gemini API</strong> diretamente na aplicação para <strong>extração estruturada de dados</strong> a partir de <strong>notas fiscais, áudios, OFX e CSV</strong>, além de automação 24h no Google Drive, painel de cartões, divisão de gastos, controle de terceiros e assistente integrado via API.
       </p>
       <p>
-        <code>Next.js 15</code> <code>TypeScript</code> <code>Tailwind</code> <code>Supabase RLS</code> <code>Gemini AI</code> <code>Apps Script</code>
+        <code>Next.js 15</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase RLS</code> <code>Gemini API</code> <code>Apps Script</code>
       </p>
       <sub>🔒 Projeto autoral em evolução contínua (v1.8+)</sub>
     </td>
@@ -92,6 +92,107 @@ const murillo = {
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=murillodejesus&theme=github_dark" alt="Resumo e Gráfico de Contribuições" width="700" />
+</p>
+
+---
+
+<p align="center">
+  <img src="./assets/footer-pt.svg" alt="Murillo de Jesus — Learn by Practice" width="100%" />
+</p>
+
+---
+
+</details>
+
+<p align="center">
+  <img src="./assets/header.svg" alt="Murillo de Jesus — Full-Stack Software Developer & AI API Integrations" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/murillo-de-jesus" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:murillodejesus02@gmail.com">
+    <img src="https://img.shields.io/badge/Email-059669?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/BYU--Pathway-Software%20Development-0f172a?style=for-the-badge&logo=bookstack&logoColor=00f59b" alt="BYU-Pathway Worldwide" />
+  <img src="https://img.shields.io/badge/Brazil-SC-064e3b?style=for-the-badge&logo=googlemaps&logoColor=00f59b" alt="São Bento do Sul, SC — Brazil" />
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+```ts
+const murillo = {
+  role: "Software Developer & Builder",
+  education: "Software Development @ BYU-Pathway Worldwide",
+  location: "São Bento do Sul, SC — Brazil (Gaúcho 🧉)",
+  focus: [
+    "Full-Stack Web Apps & Mobile-First PWAs (Next.js, React, TypeScript)",
+    "AI API Integrations in websites & apps (Gemini API, structured data extraction, automation)",
+    "Secure architecture with PostgreSQL, Supabase Auth & Row Level Security (RLS)",
+  ],
+  aiUsage:
+    "I use AI through API integrations inside websites and apps (e.g., Gemini API, structured data extraction) — not for code generation.",
+  mindset: "Learn by Practice! — learning by building real-world solutions for everyday problems.",
+};
+```
+
+> I'm passionate about turning real everyday problems into **fast, clean, and genuinely useful products**. I combine handcrafted full-stack development, mobile-first UX, and **AI API integrations inside websites and apps** (such as the **Gemini API** for structured data extraction and workflow automation) — always using AI as an integrated product feature, **not to generate code**.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+| Category | Technologies |
+| :--- | :--- |
+| **🎨 Frontend & UI** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Next.js 15](https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
+| **⚙️ Backend & Database** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase + RLS](https://img.shields.io/badge/Supabase%20%2B%20RLS-111827?style=flat-square&logo=supabase&logoColor=3ECF8E) |
+| **🤖 AI APIs & Automation** | ![Gemini API](https://img.shields.io/badge/Gemini%20API-1E293B?style=flat-square&logo=googlegemini&logoColor=00F59B) ![Structured Data Extraction](https://img.shields.io/badge/Structured%20Data%20Extraction-064E3B?style=flat-square&logo=json&logoColor=00F59B) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-0F172A?style=flat-square&logo=googleappsscript&logoColor=4285F4) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1E293B?style=flat-square&logoColor=00F59B) |
+| **☁️ Cloud & Dev Tools** | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) |
+
+> <sub>💡 **About AI usage:** I integrate AI APIs (such as the Gemini API) directly into websites and apps for structured data extraction, multimodal processing, and product automation — not for generating code.</sub>
+
+---
+
+### 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💚 MyPocket — Smart Finance PWA</h3>
+      <p>
+        Personal <strong>mobile-first PWA</strong> built with handcrafted code for smart financial management in a dark neon theme. It integrates the <strong>Gemini API</strong> directly into the app for <strong>structured data extraction</strong> from <strong>receipts, voice notes, OFX, and CSV files</strong>, alongside 24/7 Google Drive automation, credit card tracking, expense splitting, third-party balances, and an API-powered in-app assistant.
+      </p>
+      <p>
+        <code>Next.js 15</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase RLS</code> <code>Gemini API</code> <code>Apps Script</code>
+      </p>
+      <sub>🔒 Handcrafted personal project in continuous evolution (v1.8+)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://github.com/murillodejesus/Projects">Projects — Code Lab</a></h3>
+      <p>
+        Public repository gathering practical exercises, prototypes, and projects built throughout my <strong>Software Development</strong> journey at BYU-Pathway Worldwide, applying programming fundamentals, logic, web development, and clean engineering practices.
+      </p>
+      <p>
+        <code>JavaScript</code> <code>Python</code> <code>HTML5</code> <code>CSS3</code> <code>Git</code>
+      </p>
+      <sub>🌐 <a href="https://github.com/murillodejesus/Projects">Explore repository →</a></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=murillodejesus&theme=dark&hide_border=true&background=0A1322&ring=00F59B&fire=00F59B&currStreakLabel=00F59B&sideLabels=CBD5E1&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=murillodejesus&theme=github_dark" alt="GitHub Profile Summary & Contributions" width="700" />
 </p>
 
 ---

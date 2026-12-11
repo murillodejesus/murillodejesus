@@ -29,7 +29,7 @@
   </defs>
 
   <style>
-    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 658px 42px; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 594px 40px; }
     .float { animation: float 5s ease-in-out infinite; }
     @keyframes pulse {
       0%, 100% { opacity: 1; }
@@ -54,16 +54,16 @@
   <text x="90" y="38" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">~/murillodejesus/profile.ts</text>
 
   <!-- Live status pill -->
-  <rect x="614" y="25" width="258" height="30" rx="15" fill="#062C22" stroke="#00F59B" stroke-opacity="0.4" stroke-width="1"/>
-  <circle class="pulse" cx="634" cy="40" r="4.5" fill="#00F59B"/>
-  <text x="648" y="44" fill="#A7F3D0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4">BUILDING WITH AI &amp; FULL-STACK</text>
+  <rect x="574" y="25" width="298" height="30" rx="15" fill="#062C22" stroke="#00F59B" stroke-opacity="0.4" stroke-width="1"/>
+  <circle class="pulse" cx="594" cy="40" r="4.5" fill="#00F59B"/>
+  <text x="608" y="44" fill="#A7F3D0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4">FULL-STACK  •  AI API INTEGRATIONS</text>
 
   <!-- Main Heading -->
   <text x="36" y="106" fill="url(#neonText)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="900" letter-spacing="-1">Murillo de Jesus</text>
 
   <!-- Subtitle -->
-  <text x="38" y="138" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600">
-    Software Developer  •  Full-Stack Web &amp; PWA  •  AI Automations
+  <text x="38" y="138" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="600">
+    Software Developer  •  Full-Stack Web &amp; PWA  •  AI API Integrations
   </text>
 
   <!-- Mini tags -->
@@ -80,8 +80,8 @@
     <rect x="346" y="160" width="100" height="28" rx="9" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.35"/>
     <text x="396" y="178" fill="#6EE7B7">Supabase</text>
 
-    <rect x="456" y="160" width="104" height="28" rx="9" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.35"/>
-    <text x="508" y="178" fill="#DDD6FE">Gemini AI</text>
+    <rect x="456" y="160" width="110" height="28" rx="9" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.35"/>
+    <text x="511" y="178" fill="#DDD6FE">Gemini API</text>
   </g>
 
   <!-- Right decorative code emblem -->
