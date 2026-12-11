@@ -13,10 +13,10 @@
   </defs>
   <rect x="1" y="1" width="898" height="70" rx="16" fill="url(#fbg)" stroke="#00F59B" stroke-opacity="0.22" stroke-width="1"/>
   <rect x="120" y="1" width="660" height="1.5" fill="url(#fline)"/>
-  <text x="450" y="34" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="700">
-    Learn by Practice!  •  Construindo produtos reais com código, design e IA
+  <text x="450" y="34" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700">
+    Learn by Practice!  •  Building real products with handcrafted code &amp; AI API integrations
   </text>
   <text x="450" y="54" text-anchor="middle" fill="#00F59B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">
-    São Bento do Sul, SC — Brasil 🇧🇷  •  github.com/murillodejesus
+    São Bento do Sul, SC — Brazil 🇧🇷  •  github.com/murillodejesus
   </text>
 </svg>
