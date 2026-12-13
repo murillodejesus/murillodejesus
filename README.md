@@ -60,14 +60,22 @@ const murillo = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💚 <a href="https://murillodejesus.github.io/mypocket-showcase/">MyPocket — Smart Finance PWA</h3>
+      <h3>💚 <a href="https://murillodejesus.github.io/mypocket-showcase/?lang=pt">MyPocket — Smart Finance PWA</a></h3>
       <p>
         Aplicativo pessoal <strong>mobile-first (PWA)</strong> escrito com código autoral para controle financeiro inteligente em tema escuro neon. Integra a <strong>Gemini API</strong> diretamente na aplicação para <strong>extração estruturada de dados</strong> a partir de <strong>notas fiscais, áudios, OFX e CSV</strong>, além de automação 24h no Google Drive, painel de cartões, divisão de gastos, controle de terceiros e assistente integrado via API.
       </p>
       <p>
         <code>Next.js 15</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase RLS</code> <code>Gemini API</code> <code>Apps Script</code>
       </p>
-      <sub>🔒 Projeto autoral em evolução contínua (v1.8+)</sub>
+      <p>
+        <a href="https://murillodejesus.github.io/mypocket-showcase/?lang=pt" target="_blank">
+          <img src="https://img.shields.io/badge/Showcase%20ao%20Vivo%20%26%2011%20Prints-064E3B?style=flat-square&logo=googlechrome&logoColor=00F59B" alt="Abrir Showcase Interativo do MyPocket" />
+        </a>
+        <a href="https://github.com/murillodejesus/mypocket-showcase" target="_blank">
+          <img src="https://img.shields.io/badge/Arquitetura%20%26%20Case%20Study-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repositório MyPocket Showcase" />
+        </a>
+      </p>
+      <sub>🔒 Projeto autoral em evolução contínua (v2.0) · 🌐 <a href="https://murillodejesus.github.io/mypocket-showcase/?lang=pt">Abrir showcase interativo →</a></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🧩 <a href="https://github.com/murillodejesus/Projects">Projects — Laboratório de Código</a></h3>
@@ -161,14 +169,22 @@ const murillo = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💚 MyPocket — Smart Finance PWA</h3>
+      <h3>💚 <a href="https://murillodejesus.github.io/mypocket-showcase/">MyPocket — Smart Finance PWA</a></h3>
       <p>
         Personal <strong>mobile-first PWA</strong> built with handcrafted code for smart financial management in a dark neon theme. It integrates the <strong>Gemini API</strong> directly into the app for <strong>structured data extraction</strong> from <strong>receipts, voice notes, OFX, and CSV files</strong>, alongside 24/7 Google Drive automation, credit card tracking, expense splitting, third-party balances, and an API-powered in-app assistant.
       </p>
       <p>
         <code>Next.js 15</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase RLS</code> <code>Gemini API</code> <code>Apps Script</code>
       </p>
-      <sub>🔒 Handcrafted personal project in continuous evolution (v1.8+)</sub>
+      <p>
+        <a href="https://murillodejesus.github.io/mypocket-showcase/" target="_blank">
+          <img src="https://img.shields.io/badge/Live%20Showcase%20%26%2011%20Screenshots-064E3B?style=flat-square&logo=googlechrome&logoColor=00F59B" alt="Explore MyPocket Live Showcase" />
+        </a>
+        <a href="https://github.com/murillodejesus/mypocket-showcase" target="_blank">
+          <img src="https://img.shields.io/badge/Architecture%20%26%20Case%20Study-1E293B?style=flat-square&logo=github&logoColor=white" alt="MyPocket Showcase Repository" />
+        </a>
+      </p>
+      <sub>🔒 Handcrafted personal project in continuous evolution (v2.0) · 🌐 <a href="https://murillodejesus.github.io/mypocket-showcase/">Explore live showcase →</a></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🧩 <a href="https://github.com/murillodejesus/Projects">Projects — Code Lab</a></h3>
