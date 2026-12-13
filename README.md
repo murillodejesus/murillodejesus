@@ -60,7 +60,7 @@ const murillo = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💚 MyPocket — Smart Finance PWA</h3>
+      <h3>💚 <a href="https://murillodejesus.github.io/mypocket-showcase/">MyPocket — Smart Finance PWA</h3>
       <p>
         Aplicativo pessoal <strong>mobile-first (PWA)</strong> escrito com código autoral para controle financeiro inteligente em tema escuro neon. Integra a <strong>Gemini API</strong> diretamente na aplicação para <strong>extração estruturada de dados</strong> a partir de <strong>notas fiscais, áudios, OFX e CSV</strong>, além de automação 24h no Google Drive, painel de cartões, divisão de gastos, controle de terceiros e assistente integrado via API.
       </p>
