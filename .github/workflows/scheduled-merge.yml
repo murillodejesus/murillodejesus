@@ -1,0 +1,28 @@
+name: Scheduled Merge at 01:00 AM BRT
+
+on:
+  schedule:
+    # 01:00 AM BRT (Brasília, UTC-3) = 04:00 UTC
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge-pr-3:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge PR #3 if still open
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          STATE=$(gh pr view 3 --repo "${{ github.repository }}" --json state --jq .state)
+          echo "PR #3 current state: $STATE"
+          if [ "$STATE" = "OPEN" ]; then
+            gh pr merge 3 --repo "${{ github.repository }}" --squash --delete-branch
+            echo "PR #3 merged automatically at 01:00 AM BRT."
+          else
+            echo "PR #3 is already $STATE — nothing to do."
+          fi
