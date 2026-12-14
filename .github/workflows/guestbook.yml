@@ -1,0 +1,51 @@
+name: Update Interactive Visitor Guestbook
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    # Daily sync at 01:00 AM BRT (04:00 UTC)
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  update-guestbook:
+    if: >
+      github.event_name != 'issues' ||
+      startsWith(github.event.issue.title, '[Guestbook]') ||
+      contains(github.event.issue.labels.*.name, 'guestbook')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Update README guestbook tables
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: node .github/scripts/update_guestbook.mjs
+
+      - name: Commit updated guestbook
+        run: |
+          if git diff --quiet README.md; then
+            echo "No guestbook changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: update interactive visitor guestbook"
+          git push origin main

@@ -1,5 +1,8 @@
 <svg width="900" height="72" viewBox="0 0 900 72" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <clipPath id="fclip">
+      <rect x="1" y="1" width="898" height="70" rx="16"/>
+    </clipPath>
     <linearGradient id="fbg" x1="0" y1="0" x2="900" y2="72" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#050911"/>
       <stop offset="50%" stop-color="#071B17"/>
@@ -10,9 +13,31 @@
       <stop offset="50%" stop-color="#00F59B" stop-opacity="0.7"/>
       <stop offset="100%" stop-color="#00F59B" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="fsweep" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F59B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F59B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00F59B" stop-opacity="0"/>
+    </linearGradient>
   </defs>
-  <rect x="1" y="1" width="898" height="70" rx="16" fill="url(#fbg)" stroke="#00F59B" stroke-opacity="0.22" stroke-width="1"/>
-  <rect x="120" y="1" width="660" height="1.5" fill="url(#fline)"/>
+  <style>
+    .fsweep { animation: fsweepMove 4.8s linear infinite; }
+    .fdot { animation: fdotPulse 2.4s ease-in-out infinite; }
+    @keyframes fsweepMove {
+      0% { transform: translateX(-200px); }
+      100% { transform: translateX(920px); }
+    }
+    @keyframes fdotPulse {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.25; }
+    }
+  </style>
+  <rect x="1" y="1" width="898" height="70" rx="16" fill="url(#fbg)" stroke="#00F59B" stroke-opacity="0.24" stroke-width="1"/>
+  <g clip-path="url(#fclip)">
+    <rect x="120" y="1" width="660" height="1.5" fill="url(#fline)"/>
+    <rect class="fsweep" x="0" y="1" width="180" height="2" fill="url(#fsweep)"/>
+  </g>
+  <circle class="fdot" cx="30" cy="36" r="3" fill="#00F59B"/>
+  <circle class="fdot" cx="870" cy="36" r="3" fill="#00F59B"/>
   <text x="450" y="34" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700">
     Learn by Practice!  •  Building real products with handcrafted code &amp; AI API integrations
   </text>
