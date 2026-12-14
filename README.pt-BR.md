@@ -143,7 +143,7 @@ Passou por aqui? Deixe um oi ou um feedback em 1 clique — uma **GitHub Action*
 <!-- GUESTBOOK_PT:START -->
 | Visitante | Mensagem | Data |
 | :--- | :--- | :---: |
-| <img src="https://github.com/murillodejesus.png?size=40" width="28" height="28" alt="murillodejesus" /> **[@murillodejesus](https://github.com/murillodejesus)** | Seja bem-vindo(a)! Clique no botão acima para deixar seu oi 🧉 | `2026-12-14` |
+| <img src="https://github.com/murillodejesus.png?size=40" width="28" height="28" alt="murillodejesus" /> **[@murillodejesus](https://github.com/murillodejesus)** | Seja bem-vindo(a)! Clique no botão acima para deixar seu oi 🧉 | 2026-12-14 |
 <!-- GUESTBOOK_PT:END -->
 
 ---

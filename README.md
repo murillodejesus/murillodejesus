@@ -143,7 +143,7 @@ Stopped by? Say hello or drop a quick note in 1 click — a **GitHub Action** au
 <!-- GUESTBOOK_EN:START -->
 | Visitor | Message | Date |
 | :--- | :--- | :---: |
-| <img src="https://github.com/murillodejesus.png?size=40" width="28" height="28" alt="murillodejesus" /> **[@murillodejesus](https://github.com/murillodejesus)** | Welcome! Click the button above to sign the guestbook 🧉 | `2026-12-14` |
+| <img src="https://github.com/murillodejesus.png?size=40" width="28" height="28" alt="murillodejesus" /> **[@murillodejesus](https://github.com/murillodejesus)** | Welcome! Click the button above to sign the guestbook 🧉 | 2026-12-14 |
 <!-- GUESTBOOK_EN:END -->
 
 ---
