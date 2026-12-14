@@ -115,10 +115,18 @@ async function thankAndCloseIssue(issueNumber, author) {
 
 async function main() {
   const entries = await fetchGuestbookEntries();
-  let readme = fs.readFileSync("README.md", "utf8");
-  readme = replaceBlock(readme, "GUESTBOOK_PT", renderTable(entries, "pt"));
-  readme = replaceBlock(readme, "GUESTBOOK_EN", renderTable(entries, "en"));
-  fs.writeFileSync("README.md", readme, "utf8");
+
+  if (fs.existsSync("README.md")) {
+    let readmeEn = fs.readFileSync("README.md", "utf8");
+    readmeEn = replaceBlock(readmeEn, "GUESTBOOK_EN", renderTable(entries, "en"));
+    fs.writeFileSync("README.md", readmeEn, "utf8");
+  }
+
+  if (fs.existsSync("README.pt-BR.md")) {
+    let readmePt = fs.readFileSync("README.pt-BR.md", "utf8");
+    readmePt = replaceBlock(readmePt, "GUESTBOOK_PT", renderTable(entries, "pt"));
+    fs.writeFileSync("README.pt-BR.md", readmePt, "utf8");
+  }
 
   if (triggerIssueNumber && triggerAuthor) {
     await thankAndCloseIssue(triggerIssueNumber, triggerAuthor);
