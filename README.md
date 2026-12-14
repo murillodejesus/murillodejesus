@@ -78,14 +78,34 @@ const murillo = {
       <sub>🔒 Projeto autoral em evolução contínua (v2.0) · 🌐 <a href="https://murillodejesus.github.io/mypocket-showcase/?lang=pt">Abrir showcase interativo →</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/murillodejesus/Projects">Projects — Laboratório de Código</a></h3>
+      <h3>⚡ <a href="https://murillodejesus.github.io/gemini-structured-extractor/?lang=pt">Gemini Structured Extractor</a></h3>
       <p>
-        Repositório público reunindo exercícios práticos, protótipos e projetos desenvolvidos durante minha jornada em <strong>Desenvolvimento de Software</strong> na BYU-Pathway Worldwide, aplicando fundamentos de programação, lógica, web e boas práticas.
+        Aplicação web interativa open-source demonstrando na prática como integrar a <strong>Gemini API</strong> (<code>responseSchema</code>) para transformar notas fiscais, faturas e áudios em <strong>JSON e CSV tipados e validados</strong> — com Modo Demo instantâneo, Modo Live (BYOK) e testes automatizados no CI.
       </p>
       <p>
-        <code>JavaScript</code> <code>Python</code> <code>HTML5</code> <code>CSS3</code> <code>Git</code>
+        <code>React 18</code> <code>TypeScript</code> <code>Vite</code> <code>Gemini API</code> <code>Vitest</code> <code>GitHub Pages</code>
       </p>
-      <sub>🌐 <a href="https://github.com/murillodejesus/Projects">Explorar repositório →</a></sub>
+      <p>
+        <a href="https://murillodejesus.github.io/gemini-structured-extractor/?lang=pt" target="_blank">
+          <img src="https://img.shields.io/badge/Testar%20Demo%20Interativa-064E3B?style=flat-square&logo=googlechrome&logoColor=00F59B" alt="Testar Gemini Structured Extractor" />
+        </a>
+        <a href="https://github.com/murillodejesus/gemini-structured-extractor" target="_blank">
+          <img src="https://img.shields.io/badge/C%C3%B3digo--fonte-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repositório Gemini Structured Extractor" />
+        </a>
+      </p>
+      <sub>🌐 <a href="https://murillodejesus.github.io/gemini-structured-extractor/?lang=pt">Testar direto no navegador →</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧩 <a href="https://github.com/murillodejesus/Projects">Projects — Laboratório de Código (BYU-Pathway)</a></h3>
+      <p>
+        Repositório público reunindo aplicações em React + Vite, exercícios práticos, protótipos e projetos desenvolvidos durante minha jornada em <strong>Desenvolvimento de Software</strong> na BYU-Pathway Worldwide, aplicando fundamentos de programação, lógica, web e boas práticas.
+      </p>
+      <p>
+        <code>React</code> <code>Vite</code> <code>JavaScript</code> <code>Python</code> <code>HTML5</code> <code>CSS3</code> <code>Git</code>
+      </p>
+      <sub>🌐 <a href="https://github.com/murillodejesus/Projects">Explorar repositório →</a> · 🚀 <a href="https://murillodejesus.github.io/Projects/">GitHub Pages →</a></sub>
     </td>
   </tr>
 </table>
@@ -95,12 +115,34 @@ const murillo = {
 ### 📊 Atividade no GitHub
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/murillodejesus/murillodejesus/output/github-contribution-grid-snake-dark.svg" alt="Animação Snake de Contribuições" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=murillodejesus&theme=dark&hide_border=true&background=0A1322&ring=00F59B&fire=00F59B&currStreakLabel=00F59B&sideLabels=CBD5E1&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" height="165" />
 </p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=murillodejesus&theme=github_dark" alt="Resumo e Gráfico de Contribuições" width="700" />
 </p>
+
+---
+
+### 🧉 Mural Interativo de Visitantes
+
+Passou por aqui? Deixe um oi ou um feedback em 1 clique — uma **GitHub Action** adiciona seu `@usuario` e sua mensagem automaticamente aqui no mural!
+
+<p align="center">
+  <a href="https://github.com/murillodejesus/murillodejesus/issues/new?title=%5BGuestbook%5D+Ol%C3%A1+do+seu+perfil!&body=%3C!--+Escreva+sua+mensagem+curta+abaixo+e+clique+em+%22Submit+new+issue%22+--%3E%0AOl%C3%A1+Murillo!+Passando+para+conferir+seu+perfil+e+seus+projetos+%F0%9F%A7%89">
+    <img src="https://img.shields.io/badge/%F0%9F%A7%89%20Assinar%20Mural%20de%20Visitantes-064E3B?style=for-the-badge&logo=github&logoColor=00F59B" alt="Assinar Mural de Visitantes" />
+  </a>
+</p>
+
+<!-- GUESTBOOK_PT:START -->
+| Visitante | Mensagem | Data |
+| :--- | :--- | :---: |
+| <img src="https://github.com/murillodejesus.png?size=40" width="28" height="28" alt="murillodejesus" /> **[@murillodejesus](https://github.com/murillodejesus)** | Seja bem-vindo(a)! Clique no botão acima para deixar seu oi 🧉 | `2026-12-14` |
+<!-- GUESTBOOK_PT:END -->
 
 ---
 
@@ -187,14 +229,34 @@ const murillo = {
       <sub>🔒 Handcrafted personal project in continuous evolution (v2.0) · 🌐 <a href="https://murillodejesus.github.io/mypocket-showcase/">Explore live showcase →</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/murillodejesus/Projects">Projects — Code Lab</a></h3>
+      <h3>⚡ <a href="https://murillodejesus.github.io/gemini-structured-extractor/">Gemini Structured Extractor</a></h3>
       <p>
-        Public repository gathering practical exercises, prototypes, and projects built throughout my <strong>Software Development</strong> journey at BYU-Pathway Worldwide, applying programming fundamentals, logic, web development, and clean engineering practices.
+        Open-source interactive web workbench demonstrating real-world <strong>Gemini API</strong> (<code>responseSchema</code>) integration to convert receipts, invoices, and transcripts into <strong>strictly typed JSON &amp; CSV</strong> — featuring zero-key Demo Mode, Live BYOK Mode, and automated CI tests.
       </p>
       <p>
-        <code>JavaScript</code> <code>Python</code> <code>HTML5</code> <code>CSS3</code> <code>Git</code>
+        <code>React 18</code> <code>TypeScript</code> <code>Vite</code> <code>Gemini API</code> <code>Vitest</code> <code>GitHub Pages</code>
       </p>
-      <sub>🌐 <a href="https://github.com/murillodejesus/Projects">Explore repository →</a></sub>
+      <p>
+        <a href="https://murillodejesus.github.io/gemini-structured-extractor/" target="_blank">
+          <img src="https://img.shields.io/badge/Try%20Interactive%20Demo-064E3B?style=flat-square&logo=googlechrome&logoColor=00F59B" alt="Try Gemini Structured Extractor Demo" />
+        </a>
+        <a href="https://github.com/murillodejesus/gemini-structured-extractor" target="_blank">
+          <img src="https://img.shields.io/badge/Source%20Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="Gemini Structured Extractor Repository" />
+        </a>
+      </p>
+      <sub>🌐 <a href="https://murillodejesus.github.io/gemini-structured-extractor/">Try live in your browser →</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧩 <a href="https://github.com/murillodejesus/Projects">Projects — Code Lab (BYU-Pathway)</a></h3>
+      <p>
+        Public repository gathering React + Vite apps, practical exercises, prototypes, and projects built throughout my <strong>Software Development</strong> journey at BYU-Pathway Worldwide, applying programming fundamentals, logic, web development, and clean engineering practices.
+      </p>
+      <p>
+        <code>React</code> <code>Vite</code> <code>JavaScript</code> <code>Python</code> <code>HTML5</code> <code>CSS3</code> <code>Git</code>
+      </p>
+      <sub>🌐 <a href="https://github.com/murillodejesus/Projects">Explore repository →</a> · 🚀 <a href="https://murillodejesus.github.io/Projects/">GitHub Pages →</a></sub>
     </td>
   </tr>
 </table>
@@ -204,12 +266,34 @@ const murillo = {
 ### 📊 GitHub Activity
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/murillodejesus/murillodejesus/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=murillodejesus&theme=dark&hide_border=true&background=0A1322&ring=00F59B&fire=00F59B&currStreakLabel=00F59B&sideLabels=CBD5E1&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" height="165" />
 </p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=murillodejesus&theme=github_dark" alt="GitHub Profile Summary & Contributions" width="700" />
 </p>
+
+---
+
+### 🧉 Interactive Visitor Guestbook
+
+Stopped by? Say hello or drop a quick note in 1 click — a **GitHub Action** automatically adds your `@username` and message to the wall below!
+
+<p align="center">
+  <a href="https://github.com/murillodejesus/murillodejesus/issues/new?title=%5BGuestbook%5D+Hello+from+your+profile!&body=%3C!--+Write+a+short+message+below+and+click+%22Submit+new+issue%22+--%3E%0AHey+Murillo!+Great+profile+and+projects+%F0%9F%A7%89">
+    <img src="https://img.shields.io/badge/%F0%9F%A7%89%20Sign%20the%20Visitor%20Guestbook-064E3B?style=for-the-badge&logo=github&logoColor=00F59B" alt="Sign the Visitor Guestbook" />
+  </a>
+</p>
+
+<!-- GUESTBOOK_EN:START -->
+| Visitor | Message | Date |
+| :--- | :--- | :---: |
+| <img src="https://github.com/murillodejesus.png?size=40" width="28" height="28" alt="murillodejesus" /> **[@murillodejesus](https://github.com/murillodejesus)** | Welcome! Click the button above to sign the guestbook 🧉 | `2026-12-14` |
+<!-- GUESTBOOK_EN:END -->
 
 ---
 
