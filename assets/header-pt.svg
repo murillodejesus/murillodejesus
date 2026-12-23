@@ -50,11 +50,12 @@
     .sub2 { animation: cycle2 10.5s ease-in-out infinite; opacity: 0; }
     .sub3 { animation: cycle3 10.5s ease-in-out infinite; opacity: 0; }
 
-    .tag1 { animation: tagGlow 7.5s ease-in-out infinite 0s; }
-    .tag2 { animation: tagGlow 7.5s ease-in-out infinite 1.5s; }
-    .tag3 { animation: tagGlow 7.5s ease-in-out infinite 3.0s; }
-    .tag4 { animation: tagGlow 7.5s ease-in-out infinite 4.5s; }
-    .tag5 { animation: tagGlow 7.5s ease-in-out infinite 6.0s; }
+    .tag1 { animation: tagGlow 9s ease-in-out infinite 0s; }
+    .tag2 { animation: tagGlow 9s ease-in-out infinite 1.5s; }
+    .tag3 { animation: tagGlow 9s ease-in-out infinite 3.0s; }
+    .tag4 { animation: tagGlow 9s ease-in-out infinite 4.5s; }
+    .tag5 { animation: tagGlow 9s ease-in-out infinite 6.0s; }
+    .tag6 { animation: tagGlow 9s ease-in-out infinite 7.5s; }
 
     .bar1 { animation: barPulse 3.2s ease-in-out infinite 0s; }
     .bar2 { animation: barPulse 3.2s ease-in-out infinite 0.5s; }
@@ -126,7 +127,7 @@
   <g clip-path="url(#cardClipPt)">
     <rect x="1" y="1" width="898" height="218" fill="url(#gridPt)"/>
     <rect class="aura" x="1" y="1" width="898" height="218" fill="url(#aura1Pt)"/>
-    <rect x="1" y="1" width="898" height="218" fill="url(#aura2Pt)"/>
+    <rect class="aura" x="1" y="1" width="898" height="218" fill="url(#aura2Pt)"/>
     <rect class="sweep" x="0" y="1" width="220" height="2" fill="url(#sweepGradPt)"/>
   </g>
 
@@ -138,41 +139,45 @@
   <rect class="cursor" x="282" y="27" width="7" height="13" rx="1.5" fill="#00F59B" fill-opacity="0.85"/>
 
   <!-- Live status pill -->
-  <rect x="532" y="25" width="340" height="30" rx="15" fill="#062C22" stroke="#00F59B" stroke-opacity="0.45" stroke-width="1"/>
-  <circle class="pulse" cx="552" cy="40" r="4.5" fill="#00F59B"/>
-  <text x="566" y="44" fill="#A7F3D0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4">FULL-STACK  •  INTEGRAÇÃO DE APIS DE IA</text>
+  <rect x="520" y="25" width="352" height="30" rx="15" fill="#062C22" stroke="#00F59B" stroke-opacity="0.45" stroke-width="1"/>
+  <circle class="pulse" cx="540" cy="40" r="4.5" fill="#00F59B"/>
+  <text x="554" y="44" fill="#A7F3D0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="0.25">WEB, DESKTOP &amp; INTEGRAÇÃO DE APIS DE IA</text>
 
   <!-- Main Heading -->
   <text x="36" y="105" fill="url(#neonTextPt)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="900" letter-spacing="-1">Murillo de Jesus</text>
 
   <!-- Animated cycling subtitles -->
-  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="600">
-    <text class="sub1" x="38" y="137" fill="#CBD5E1">Desenvolvedor de Software  •  Web &amp; PWA Full-Stack  •  APIs de IA</text>
-    <text class="sub2" x="38" y="137" fill="#A7F3D0">Código Autoral em TypeScript, Next.js &amp; Python  •  Sem IA p/ Codar</text>
-    <text class="sub3" x="38" y="137" fill="#BAE6FD">Extração Estruturada de Dados  •  Gemini API &amp; Supabase RLS</text>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="600">
+    <text class="sub1" x="38" y="137" fill="#CBD5E1">Desenvolvedor de Software  •  Web &amp; PWA, Desktop Windows &amp; Mobile</text>
+    <text class="sub2" x="38" y="137" fill="#A7F3D0">Código Autoral em TypeScript, Next.js, C# &amp; Python  •  Sem IA p/ Codar</text>
+    <text class="sub3" x="38" y="137" fill="#BAE6FD">Gemini API &amp; Ollama Local  •  Supabase RLS &amp; DevSecOps</text>
   </g>
 
   <!-- Mini tags with sequential glow -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">
     <g class="tag1">
-      <rect x="36" y="160" width="108" height="28" rx="9" fill="#00F59B" fill-opacity="0.12" stroke="#00F59B" stroke-opacity="0.4"/>
-      <text x="90" y="178" fill="#00F59B">TypeScript</text>
+      <rect x="36" y="160" width="96" height="28" rx="9" fill="#00F59B" fill-opacity="0.12" stroke="#00F59B" stroke-opacity="0.4"/>
+      <text x="84" y="178" fill="#00F59B">TypeScript</text>
     </g>
     <g class="tag2">
-      <rect x="154" y="160" width="88" height="28" rx="9" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.4"/>
-      <text x="198" y="178" fill="#6EE7B7">Next.js</text>
+      <rect x="140" y="160" width="76" height="28" rx="9" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="178" y="178" fill="#6EE7B7">Next.js</text>
     </g>
     <g class="tag3">
-      <rect x="252" y="160" width="84" height="28" rx="9" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4"/>
-      <text x="294" y="178" fill="#7DD3FC">Python</text>
+      <rect x="224" y="160" width="86" height="28" rx="9" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.4"/>
+      <text x="267" y="178" fill="#99F6E4">C# / .NET</text>
     </g>
     <g class="tag4">
-      <rect x="346" y="160" width="100" height="28" rx="9" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.4"/>
-      <text x="396" y="178" fill="#6EE7B7">Supabase</text>
+      <rect x="318" y="160" width="74" height="28" rx="9" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <text x="355" y="178" fill="#7DD3FC">Python</text>
     </g>
     <g class="tag5">
-      <rect x="456" y="160" width="110" height="28" rx="9" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.4"/>
-      <text x="511" y="178" fill="#DDD6FE">Gemini API</text>
+      <rect x="400" y="160" width="88" height="28" rx="9" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.4"/>
+      <text x="444" y="178" fill="#6EE7B7">Supabase</text>
+    </g>
+    <g class="tag6">
+      <rect x="496" y="160" width="96" height="28" rx="9" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.4"/>
+      <text x="544" y="178" fill="#DDD6FE">Gemini API</text>
     </g>
   </g>
 
@@ -185,9 +190,9 @@
       <circle class="pulse" cx="152" cy="19.5" r="2.8" fill="#00F59B"/>
       <text x="159" y="22.8" fill="#A7F3D0" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700">FLUXO API</text>
 
-      <!-- Node 1: App / PWA -->
+      <!-- Node 1: App / Desktop -->
       <rect x="14" y="34" width="84" height="22" rx="6" fill="#111C2E" stroke="#38BDF8" stroke-opacity="0.45"/>
-      <text x="56" y="48.5" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">Web / PWA</text>
+      <text x="56" y="48.5" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">Web / Win</text>
 
       <!-- Connector 1 -->
       <line class="flow-line" x1="56" y1="56" x2="56" y2="71" stroke="#00F59B" stroke-opacity="0.65" stroke-width="1.5"/>
