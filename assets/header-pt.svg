@@ -148,7 +148,7 @@
 
   <!-- Animated cycling subtitles -->
   <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="600">
-    <text class="sub1" x="38" y="137" fill="#CBD5E1">Desenvolvedor de Software  •  Web &amp; PWA, Desktop Windows &amp; Mobile</text>
+    <text class="sub1" x="38" y="137" fill="#CBD5E1">Desenvolvedor de Software  •  Web &amp; PWA, Desktop Windows &amp; APIs de IA</text>
     <text class="sub2" x="38" y="137" fill="#A7F3D0">Código Autoral em TypeScript, Next.js, C# &amp; Python  •  Sem IA p/ Codar</text>
     <text class="sub3" x="38" y="137" fill="#BAE6FD">Gemini API &amp; Ollama Local  •  Supabase RLS &amp; DevSecOps</text>
   </g>

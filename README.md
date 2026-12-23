@@ -41,7 +41,7 @@ const murillo = {
 };
 ```
 
-> I'm passionate about turning real everyday problems into **fast, secure, and genuinely useful products** across **Web, Windows Desktop, and Mobile**. I combine handcrafted full-stack engineering with **AI API integrations inside my apps** (such as the **Gemini API** and **Ollama** for structured extraction and hybrid tool-calling) — always using AI as an integrated product capability, **not to generate code**.
+> I'm passionate about turning real everyday problems into **fast, secure, and genuinely useful products** across **Web, Mobile-First PWAs, and Windows Desktop**. I combine handcrafted full-stack engineering with **AI API integrations inside my apps** (such as the **Gemini API** and **Ollama** for structured extraction and hybrid tool-calling) — always using AI as an integrated product capability, **not to generate code**.
 
 ---
 
@@ -49,9 +49,9 @@ const murillo = {
 
 | Category | Technologies |
 | :--- | :--- |
-| **🎨 Frontend & Apps** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Next.js 15/16](https://img.shields.io/badge/Next.js%2015%2F16-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React 19](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square&logo=electron&logoColor=9FEAF9) ![Expo Android](https://img.shields.io/badge/Expo%20(Android)-1B1F23?style=flat-square&logo=expo&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
+| **🎨 Frontend & Apps** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Next.js 15](https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React 19](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square&logo=electron&logoColor=9FEAF9) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
 | **⚙️ Backend, Native & DB** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET%20(WinRT)-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase + RLS](https://img.shields.io/badge/Supabase%20%2B%20RLS-111827?style=flat-square&logo=supabase&logoColor=3ECF8E) ![WebAuthn & DPAPI](https://img.shields.io/badge/WebAuthn%20%26%20DPAPI-064E3B?style=flat-square&logoColor=00F59B) |
-| **🤖 AI APIs & Automation** | ![Gemini API](https://img.shields.io/badge/Gemini%20API-1E293B?style=flat-square&logo=googlegemini&logoColor=00F59B) ![Ollama Local](https://img.shields.io/badge/Ollama%20(Local)-0F172A?style=flat-square&logo=ollama&logoColor=white) ![Structured Data Extraction](https://img.shields.io/badge/Structured%20Data%20Extraction-064E3B?style=flat-square&logo=json&logoColor=00F59B) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-0F172A?style=flat-square&logo=googleappsscript&logoColor=4285F4) ![Drive & YouTube APIs](https://img.shields.io/badge/Drive%20%26%20YouTube%20APIs-1E293B?style=flat-square&logo=google&logoColor=34D399) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1E293B?style=flat-square&logoColor=00F59B) |
+| **🤖 AI APIs & Automation** | ![Gemini API](https://img.shields.io/badge/Gemini%20API-1E293B?style=flat-square&logo=googlegemini&logoColor=00F59B) ![Ollama Local](https://img.shields.io/badge/Ollama%20(Local)-0F172A?style=flat-square&logo=ollama&logoColor=white) ![Structured Data Extraction](https://img.shields.io/badge/Structured%20Data%20Extraction-064E3B?style=flat-square&logo=json&logoColor=00F59B) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-0F172A?style=flat-square&logo=googleappsscript&logoColor=4285F4) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1E293B?style=flat-square&logoColor=00F59B) |
 | **☁️ Testing, Cloud & Tools** | ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) |
 
 > <sub>💡 **About AI usage:** I integrate AI APIs (such as the Gemini API and local Ollama) directly into apps and websites for structured data extraction, multimodal processing, and assistant workflows — not for generating code.</sub>
@@ -101,24 +101,6 @@ const murillo = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🕊️ <a href="https://github.com/murillodejesus/legacy-journal-showcase">Legacy Journal <code>v0.2.0</code> — Memory &amp; Legacy Vault</a></h3>
-      <p>
-        Personal digital legacy platform to capture daily <strong>videos, voice notes, photos, and stories</strong> for future generations with zero cloud storage cost, Duolingo-style habit streaks, <strong>Expo Android (<code>.apk</code> + OTA)</strong> roadmap, YouTube/Google Drive APIs, and a <strong>2-layer Dead Man's Switch</strong> backed by PostgreSQL RLS.
-      </p>
-      <p>
-        <code>Next.js 16</code> <code>TypeScript</code> <code>Supabase RLS</code> <code>Expo Android</code> <code>YouTube &amp; Drive APIs</code>
-      </p>
-      <p>
-        <a href="https://murillodejesus.github.io/legacy-journal-showcase/" target="_blank">
-          <img src="https://img.shields.io/badge/Interactive%20Showcase-064E3B?style=flat-square&logo=googlechrome&logoColor=00F59B" alt="Legacy Journal Interactive Showcase" />
-        </a>
-        <a href="https://github.com/murillodejesus/legacy-journal-showcase" target="_blank">
-          <img src="https://img.shields.io/badge/Architecture%20%26%20Case%20Study-1E293B?style=flat-square&logo=github&logoColor=white" alt="Legacy Journal Showcase Repository" />
-        </a>
-      </p>
-      <sub>🔒 Personal project in evolution (v0.2.0) · 🌐 <a href="https://github.com/murillodejesus/legacy-journal-showcase">View architecture &amp; case study →</a></sub>
-    </td>
-    <td width="50%" valign="top">
       <h3>⚡ <a href="https://murillodejesus.github.io/gemini-structured-extractor/">Gemini Structured Extractor</a></h3>
       <p>
         Open-source interactive web workbench demonstrating real-world <strong>Gemini API</strong> (<code>responseSchema</code>) integration to convert receipts, invoices, and transcripts into <strong>strictly typed JSON &amp; CSV</strong> — featuring zero-key Demo Mode, Live BYOK Mode, and automated Vitest CI checks.
@@ -136,15 +118,21 @@ const murillo = {
       </p>
       <sub>🌐 <a href="https://murillodejesus.github.io/gemini-structured-extractor/">Try live in your browser →</a></sub>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>🧩 <a href="https://github.com/murillodejesus/Projects">Projects — Code Lab (BYU-Pathway)</a></h3>
       <p>
         Public repository gathering React + Vite apps, practical exercises, prototypes, and projects built throughout my <strong>Software Development</strong> journey at BYU-Pathway Worldwide, applying programming fundamentals, logic, web development, and clean engineering practices.
       </p>
       <p>
         <code>React</code> <code>Vite</code> <code>JavaScript</code> <code>Python</code> <code>HTML5</code> <code>CSS3</code> <code>Git</code>
+      </p>
+      <p>
+        <a href="https://github.com/murillodejesus/Projects" target="_blank">
+          <img src="https://img.shields.io/badge/Explore%20Repository-1E293B?style=flat-square&logo=github&logoColor=white" alt="Projects Repository" />
+        </a>
+        <a href="https://murillodejesus.github.io/Projects/" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub%20Pages-064E3B?style=flat-square&logo=googlechrome&logoColor=00F59B" alt="Projects GitHub Pages" />
+        </a>
       </p>
       <sub>🌐 <a href="https://github.com/murillodejesus/Projects">Explore repository →</a> · 🚀 <a href="https://murillodejesus.github.io/Projects/">GitHub Pages →</a></sub>
     </td>
