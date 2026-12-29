@@ -141,16 +141,16 @@
   <!-- Live status pill -->
   <rect x="556" y="25" width="316" height="30" rx="15" fill="#062C22" stroke="#00F59B" stroke-opacity="0.45" stroke-width="1"/>
   <circle class="pulse" cx="576" cy="40" r="4.5" fill="#00F59B"/>
-  <text x="590" y="44" fill="#A7F3D0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.3">WEB, DESKTOP &amp; AI API INTEGRATIONS</text>
+  <text x="590" y="44" fill="#A7F3D0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.3">SYSTEMS ANALYST  •  DEV, QA &amp; AI APIS</text>
 
   <!-- Main Heading -->
   <text x="36" y="105" fill="url(#neonText)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="900" letter-spacing="-1">Murillo de Jesus</text>
 
   <!-- Animated cycling subtitles -->
   <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.5" font-weight="600">
-    <text class="sub1" x="38" y="137" fill="#CBD5E1">Software Developer  •  Web &amp; PWA, Windows Desktop &amp; AI APIs</text>
-    <text class="sub2" x="38" y="137" fill="#A7F3D0">Handcrafted TypeScript, Next.js, C# &amp; Python  •  Not AI-Generated Code</text>
-    <text class="sub3" x="38" y="137" fill="#BAE6FD">Gemini API &amp; Ollama Integrations  •  Supabase RLS &amp; DevSecOps</text>
+    <text class="sub1" x="38" y="137" fill="#CBD5E1">Systems Analyst (ERP &amp; QA)  •  B.S. Software Dev @ BYU-Idaho</text>
+    <text class="sub2" x="38" y="137" fill="#A7F3D0">Web, PWAs &amp; Windows Desktop  •  TypeScript, Next.js, C#, Python &amp; SQL</text>
+    <text class="sub3" x="38" y="137" fill="#BAE6FD">AI API Integrations (Gemini &amp; Ollama)  •  Supabase RLS &amp; Testing</text>
   </g>
 
   <!-- Mini tags with sequential glow -->
@@ -164,20 +164,20 @@
       <text x="178" y="178" fill="#6EE7B7">Next.js</text>
     </g>
     <g class="tag3">
-      <rect x="224" y="160" width="86" height="28" rx="9" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.4"/>
-      <text x="267" y="178" fill="#99F6E4">C# / .NET</text>
+      <rect x="224" y="160" width="74" height="28" rx="9" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <text x="261" y="178" fill="#7DD3FC">Python</text>
     </g>
     <g class="tag4">
-      <rect x="318" y="160" width="74" height="28" rx="9" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4"/>
-      <text x="355" y="178" fill="#7DD3FC">Python</text>
+      <rect x="306" y="160" width="64" height="28" rx="9" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.4"/>
+      <text x="338" y="178" fill="#6EE7B7">SQL</text>
     </g>
     <g class="tag5">
-      <rect x="400" y="160" width="88" height="28" rx="9" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.4"/>
-      <text x="444" y="178" fill="#6EE7B7">Supabase</text>
+      <rect x="378" y="160" width="88" height="28" rx="9" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.4"/>
+      <text x="422" y="178" fill="#99F6E4">C# / .NET</text>
     </g>
     <g class="tag6">
-      <rect x="496" y="160" width="96" height="28" rx="9" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.4"/>
-      <text x="544" y="178" fill="#DDD6FE">Gemini API</text>
+      <rect x="474" y="160" width="96" height="28" rx="9" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.4"/>
+      <text x="522" y="178" fill="#DDD6FE">Gemini API</text>
     </g>
   </g>
 

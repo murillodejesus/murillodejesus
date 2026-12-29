@@ -16,7 +16,8 @@
   <a href="mailto:murillodejesus02@gmail.com">
     <img src="https://img.shields.io/badge/Email-059669?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/BYU--Pathway-Software%20Development-0f172a?style=for-the-badge&logo=bookstack&logoColor=00f59b" alt="BYU-Pathway Worldwide" />
+  <img src="https://img.shields.io/badge/Munhoz%20Tecnologia-Analista%20de%20Sistemas%20(3%20anos)-0f172a?style=for-the-badge&logo=briefcase&logoColor=00f59b" alt="Analista de Sistemas na Munhoz Tecnologia" />
+  <img src="https://img.shields.io/badge/BYU--Idaho-B.S.%20Software%20Dev-0f172a?style=for-the-badge&logo=bookstack&logoColor=00f59b" alt="BYU-Idaho B.S. Software Development" />
   <img src="https://img.shields.io/badge/Brasil-SC-064e3b?style=for-the-badge&logo=googlemaps&logoColor=00f59b" alt="São Bento do Sul, SC" />
 </p>
 
@@ -26,22 +27,24 @@
 
 ```ts
 const murillo = {
-  role: "Software Developer & Product Builder",
-  education: "Software Development @ BYU-Pathway Worldwide",
+  role: "Analista de Sistemas @ Munhoz Tecnologia (3 anos) & Software Developer",
+  education: "B.S. in Software Development @ BYU-Idaho",
   location: "São Bento do Sul, SC — Brasil (Gaúcho 🧉)",
-  focus: [
-    "Aplicações Web Offline-First & PWAs Mobile-First (Next.js 15/16, React 19, TypeScript)",
-    "Engenharia Desktop Windows & Sidecars Nativos (Electron, C# / .NET, WinRT, Win32)",
-    "Integração de APIs de IA em sites e apps (Gemini API, fallback local Ollama, extração estruturada)",
-    "Segurança & DevSecOps (PostgreSQL RLS, WebAuthn, Windows DPAPI, CSRF/CORS, Vitest)",
+  experience: [
+    "Software de varejo e sistemas ERP, regras fiscais/financeiras, testes (QA) & SQL",
+    "Ponte entre necessidades de clientes e engenharia com análise técnica e validação",
   ],
-  aiUsage:
-    "Uso IA exclusivamente via integração de APIs em sites e apps (ex.: Gemini API, extração estruturada de dados, agentes híbridos) — não para gerar código.",
-  mindset: "Learn by Practice! — aprender construindo soluções reais para o dia a dia.",
+  building: [
+    "Aplicações Web Offline-First & PWAs Mobile-First (Next.js 15, React 19, TypeScript)",
+    "Engenharia Desktop Windows & Sidecars Nativos (Electron, C# / .NET, WinRT, Win32)",
+    "Integração de APIs de IA (Gemini API, fallback local Ollama, extração estruturada)",
+    "Segurança & Qualidade (PostgreSQL RLS, WebAuthn, Windows DPAPI, Vitest)",
+  ],
+  mindset: "Learn by Practice! — unindo análise de sistemas, QA e software real.",
 };
 ```
 
-> Sou apaixonado por transformar problemas reais do dia a dia em **produtos rápidos, seguros e úteis** em **Web, PWAs Mobile-First e Desktop Windows**. Uno engenharia full-stack autoral com **integração de APIs de IA dentro dos aplicativos** (como a **Gemini API** e **Ollama** para extração estruturada e execução híbrida de ferramentas) — sempre utilizando IA como funcionalidade do produto, **e não para gerar código**.
+> Sou **Analista de Sistemas** com **3 anos de experiência na Munhoz Tecnologia**, atuando com software de varejo e sistemas ERP em fluxos financeiros, fiscais e de gestão — conectando necessidades de negócio e time de engenharia por meio de análise técnica, testes de software (QA) e SQL. Em paralelo, curso **B.S. in Software Development na BYU-Idaho**, construindo projetos em Web, PWAs e Desktop Windows com **integração de APIs de IA** (Gemini API e Ollama).
 
 ---
 
@@ -50,11 +53,11 @@ const murillo = {
 | Categoria | Tecnologias |
 | :--- | :--- |
 | **🎨 Frontend & Apps** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Next.js 15](https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React 19](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square&logo=electron&logoColor=9FEAF9) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
-| **⚙️ Backend, Nativo & DB** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET%20(WinRT)-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase + RLS](https://img.shields.io/badge/Supabase%20%2B%20RLS-111827?style=flat-square&logo=supabase&logoColor=3ECF8E) ![WebAuthn & DPAPI](https://img.shields.io/badge/WebAuthn%20%26%20DPAPI-064E3B?style=flat-square&logoColor=00F59B) |
+| **⚙️ Backend, Nativo & DB** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET%20(WinRT)-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase + RLS](https://img.shields.io/badge/Supabase%20%2B%20RLS-111827?style=flat-square&logo=supabase&logoColor=3ECF8E) ![WebAuthn & DPAPI](https://img.shields.io/badge/WebAuthn%20%26%20DPAPI-064E3B?style=flat-square&logoColor=00F59B) |
 | **🤖 AI APIs & Automação** | ![Gemini API](https://img.shields.io/badge/Gemini%20API-1E293B?style=flat-square&logo=googlegemini&logoColor=00F59B) ![Ollama Local](https://img.shields.io/badge/Ollama%20(Local)-0F172A?style=flat-square&logo=ollama&logoColor=white) ![Structured Data Extraction](https://img.shields.io/badge/Structured%20Data%20Extraction-064E3B?style=flat-square&logo=json&logoColor=00F59B) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-0F172A?style=flat-square&logo=googleappsscript&logoColor=4285F4) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1E293B?style=flat-square&logoColor=00F59B) |
-| **☁️ Testes, Cloud & Tools** | ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) |
+| **☁️ QA, Cloud & Tools** | ![Software Testing / QA](https://img.shields.io/badge/Software%20Testing%20%2F%20QA-064E3B?style=flat-square&logoColor=00F59B) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) |
 
-> <sub>💡 **Sobre o uso de IA:** integro APIs de IA (como a Gemini API e Ollama local) diretamente em sites e apps para extração estruturada de dados, processamento multimodal e assistentes integrados — não para gerar código.</sub>
+> <sub>💡 **APIs de IA na prática:** integro APIs de IA (como a Gemini API e Ollama local) diretamente em sites e apps para extração estruturada de dados, processamento multimodal e assistentes integrados.</sub>
 
 ---
 
