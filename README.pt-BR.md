@@ -35,13 +35,13 @@ const murillo = {
     "Integração de APIs de IA em sites e apps (Gemini API, fallback local Ollama, extração estruturada)",
     "Segurança & DevSecOps (PostgreSQL RLS, WebAuthn, Windows DPAPI, CSRF/CORS, Vitest)",
   ],
-  aiUsage:
-    "Uso IA exclusivamente via integração de APIs em sites e apps (ex.: Gemini API, extração estruturada de dados, agentes híbridos) — não para gerar código.",
+  aiApis:
+    "Gemini API, Ollama (Local), extração estruturada de dados e tool-calling híbrido em apps e sites",
   mindset: "Learn by Practice! — aprender construindo soluções reais para o dia a dia.",
 };
 ```
 
-> Sou apaixonado por transformar problemas reais do dia a dia em **produtos rápidos, seguros e úteis** em **Web, PWAs Mobile-First e Desktop Windows**. Uno engenharia full-stack autoral com **integração de APIs de IA dentro dos aplicativos** (como a **Gemini API** e **Ollama** para extração estruturada e execução híbrida de ferramentas) — sempre utilizando IA como funcionalidade do produto, **e não para gerar código**.
+> Sou apaixonado por transformar problemas reais do dia a dia em **produtos rápidos, seguros e úteis** em **Web, PWAs Mobile-First e Desktop Windows**. Uno engenharia full-stack com **integração de APIs de IA** (como a **Gemini API** e **Ollama**) para extração estruturada de dados, fluxos multimodais e assistentes inteligentes.
 
 ---
 
@@ -54,7 +54,7 @@ const murillo = {
 | **🤖 AI APIs & Automação** | ![Gemini API](https://img.shields.io/badge/Gemini%20API-1E293B?style=flat-square&logo=googlegemini&logoColor=00F59B) ![Ollama Local](https://img.shields.io/badge/Ollama%20(Local)-0F172A?style=flat-square&logo=ollama&logoColor=white) ![Structured Data Extraction](https://img.shields.io/badge/Structured%20Data%20Extraction-064E3B?style=flat-square&logo=json&logoColor=00F59B) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-0F172A?style=flat-square&logo=googleappsscript&logoColor=4285F4) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1E293B?style=flat-square&logoColor=00F59B) |
 | **☁️ Testes, Cloud & Tools** | ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) |
 
-> <sub>💡 **Sobre o uso de IA:** integro APIs de IA (como a Gemini API e Ollama local) diretamente em sites e apps para extração estruturada de dados, processamento multimodal e assistentes integrados — não para gerar código.</sub>
+> <sub>💡 **APIs de IA na prática:** integro APIs de IA (como a Gemini API e Ollama local) diretamente em sites e apps para extração estruturada de dados, processamento multimodal e assistentes integrados.</sub>
 
 ---
 

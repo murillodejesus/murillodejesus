@@ -35,13 +35,13 @@ const murillo = {
     "AI API Integrations in apps & websites (Gemini API, Ollama local fallback, structured extraction)",
     "Security & DevSecOps (PostgreSQL RLS, WebAuthn, Windows DPAPI, CSRF/CORS, Vitest)",
   ],
-  aiUsage:
-    "I use AI strictly through API integrations inside websites and apps (e.g., Gemini API, structured data extraction, hybrid local/cloud agents) — never to generate code.",
+  aiApis:
+    "Gemini API, Ollama (Local), structured data extraction & hybrid tool-calling inside apps and websites",
   mindset: "Learn by Practice! — learning by engineering real-world products for everyday life.",
 };
 ```
 
-> I'm passionate about turning real everyday problems into **fast, secure, and genuinely useful products** across **Web, Mobile-First PWAs, and Windows Desktop**. I combine handcrafted full-stack engineering with **AI API integrations inside my apps** (such as the **Gemini API** and **Ollama** for structured extraction and hybrid tool-calling) — always using AI as an integrated product capability, **not to generate code**.
+> I'm passionate about turning real everyday problems into **fast, secure, and genuinely useful products** across **Web, Mobile-First PWAs, and Windows Desktop**. I combine full-stack engineering with **AI API integrations** (such as the **Gemini API** and **Ollama**) for structured data extraction, multimodal workflows, and smart assistants.
 
 ---
 
@@ -54,7 +54,7 @@ const murillo = {
 | **🤖 AI APIs & Automation** | ![Gemini API](https://img.shields.io/badge/Gemini%20API-1E293B?style=flat-square&logo=googlegemini&logoColor=00F59B) ![Ollama Local](https://img.shields.io/badge/Ollama%20(Local)-0F172A?style=flat-square&logo=ollama&logoColor=white) ![Structured Data Extraction](https://img.shields.io/badge/Structured%20Data%20Extraction-064E3B?style=flat-square&logo=json&logoColor=00F59B) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-0F172A?style=flat-square&logo=googleappsscript&logoColor=4285F4) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1E293B?style=flat-square&logoColor=00F59B) |
 | **☁️ Testing, Cloud & Tools** | ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) |
 
-> <sub>💡 **About AI usage:** I integrate AI APIs (such as the Gemini API and local Ollama) directly into apps and websites for structured data extraction, multimodal processing, and assistant workflows — not for generating code.</sub>
+> <sub>💡 **AI APIs in practice:** I integrate AI APIs (such as the Gemini API and local Ollama) directly into apps and websites for structured data extraction, multimodal processing, and assistant workflows.</sub>
 
 ---
 
@@ -83,7 +83,7 @@ const murillo = {
     <td width="50%" valign="top">
       <h3>💚 <a href="https://murillodejesus.github.io/mypocket-showcase/">MyPocket <code>v2.0.5</code> — Smart Finance PWA</a></h3>
       <p>
-        Personal <strong>Offline-First &amp; Mobile-First PWA</strong> built with handcrafted code in a dark neon theme. Integrates the <strong>Gemini API</strong> for <strong>structured data extraction</strong> from <strong>receipts, voice notes, OFX, and CSV files</strong>, 24/7 Google Drive sync, 1-tap <strong>WebAuthn biometrics</strong>, 1-click import rollback, LGPD/WCAG 2.1 AA compliance, and full DevSecOps hardening (CSRF/CORS, Magic Bytes, <code>0</code> audit vulns).
+        Personal <strong>Offline-First &amp; Mobile-First PWA</strong> in a dark neon theme. Integrates the <strong>Gemini API</strong> for <strong>structured data extraction</strong> from <strong>receipts, voice notes, OFX, and CSV files</strong>, 24/7 Google Drive sync, 1-tap <strong>WebAuthn biometrics</strong>, 1-click import rollback, LGPD/WCAG 2.1 AA compliance, and full DevSecOps hardening (CSRF/CORS, Magic Bytes, <code>0</code> audit vulns).
       </p>
       <p>
         <code>Next.js 15</code> <code>TypeScript</code> <code>Supabase RLS</code> <code>WebAuthn</code> <code>Gemini API</code> <code>Apps Script</code>
